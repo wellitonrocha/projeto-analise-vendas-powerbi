@@ -109,6 +109,13 @@ https://app.powerbi.com/view?r=eyJrIjoiYmVkY2Q4ZjItZjdiMC00MGZmLTkwNDktN2NiNDE2Y
 
 ---
 
+# 🎨 Design Visual  
+
+Os backgrounds e elementos gráficos utilizados no relatório foram desenvolvidos por mim no **Figma**, garantindo uma identidade visual moderna, limpa e totalmente personalizada.  
+Todo o material visual utilizado no Power BI está organizado na pasta **`/ativos`**, incluindo versões exportadas e arquivos originais que compõem o layout final do dashboard.
+
+---
+
 # 🧠 Principais Medidas DAX Utilizadas
 
 ### **Faturamento**
@@ -173,6 +180,7 @@ Valor Meta = SUM(f_Metas[ValorMeta])
 - Power Query
 - Modelagem Dimensional
 - Excel
+- Figma (design visual)
 
 ---
 
