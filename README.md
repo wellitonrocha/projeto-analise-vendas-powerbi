@@ -23,7 +23,7 @@ Criar uma solução visual e interativa para monitorar:
 - Performance dos vendedores  
 - Tendências e variações relevantes  
 
-A entrega final inclui dashboard completo, documentação e modelo de dados estruturado.
+A entrega final inclui dashboard completo, e modelo de dados estruturado.
 
 ---
 
